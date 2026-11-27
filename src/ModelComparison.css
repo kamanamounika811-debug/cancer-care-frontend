@@ -1,0 +1,128 @@
+.model-comparison {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  color: #253044;
+}
+.mc-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.mc-eyebrow {
+  color: #6475D9;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin: 0 0 7px;
+}
+.mc-heading h2 {
+  margin: 0 0 7px;
+  font-size: 25px;
+  color: #202b3c;
+}
+.mc-heading p:not(.mc-eyebrow) {
+  margin: 0;
+  color: #778195;
+  font-size: 14px;
+}
+.mc-count {
+  background: #eef0ff;
+  color: #5969c4;
+  border-radius: 20px;
+  padding: 8px 13px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.mc-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.mc-summary-card, .mc-chart-card, .mc-insight-card {
+  background: #fff;
+  border: 1px solid #e9edf3;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(32, 43, 60, 0.04);
+}
+.mc-model-name {
+  display: block;
+  color: #697589;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.mc-summary-card > strong {
+  display: block;
+  font-size: 30px;
+  line-height: 1.2;
+  color: #253044;
+}
+.mc-summary-card > small {
+  color: #8791a1;
+  font-size: 12px;
+}
+.mc-mini-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  border-top: 1px solid #edf0f4;
+  margin-top: 17px;
+  padding-top: 14px;
+}
+.mc-mini-stats span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #8791a1;
+  font-size: 11px;
+}
+.mc-mini-stats b {
+  color: #344054;
+  font-size: 13px;
+}
+.mc-card-heading h3, .mc-insight-card h3 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  color: #293548;
+}
+.mc-card-heading p {
+  margin: 0;
+  font-size: 12px;
+  color: #8993a3;
+}
+.mc-chart {
+  width: 100%;
+  height: 340px;
+  margin-top: 16px;
+}
+.mc-insight-card {
+  background: #f8f9ff;
+  border-color: #e7eaff;
+}
+.mc-insight-card p {
+  color: #566176;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.mc-insight-card small {
+  color: #8993a3;
+  line-height: 1.5;
+}
+.mc-error {
+  color: #c64b4b;
+  padding: 14px;
+  background: #fff4f4;
+  border-radius: 10px;
+}
+@media (max-width: 650px) {
+  .mc-summary-grid { grid-template-columns: 1fr; }
+  .mc-summary-card { padding: 16px; }
+  .mc-mini-stats { gap: 5px; }
+  .mc-mini-stats b { font-size: 12px; }
+  .mc-chart { height: 290px; }
+}

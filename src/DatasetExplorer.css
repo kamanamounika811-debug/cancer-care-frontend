@@ -1,0 +1,65 @@
+/* Dataset Explorer — polished responsive styles */
+.dataset-page { display:flex; flex-direction:column; gap:22px; min-width:0; }
+.dataset-heading { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+.dataset-eyebrow { color:#168c83; font-size:10px; font-weight:800; letter-spacing:1.35px; margin-bottom:8px; }
+.dataset-heading h2 { color:#172b4d; font-size:25px; margin:0 0 6px; }
+.dataset-heading p,.dataset-records-heading p { color:#8290a5; font-size:13px; margin:0; }
+.dataset-badge { display:inline-flex; align-items:center; gap:7px; white-space:nowrap; background:#eaf6f4; color:#168c83; border:1px solid #d5eeea; padding:9px 13px; border-radius:30px; font-size:12px; font-weight:700; }
+.dataset-stats-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.dataset-stat-card { background:#fff; border:1px solid #e9eef4; border-radius:14px; padding:18px 19px; min-width:0; box-shadow:0 4px 16px rgba(26,45,75,.035); }
+.dataset-stat-icon { display:grid; place-items:center; width:36px; height:36px; border-radius:10px; margin-bottom:12px; }
+.dataset-stat-icon.teal { color:#168c83; background:#e8f5f3; }
+.dataset-stat-icon.purple { color:#7964bd; background:#f0edfa; }
+.dataset-stat-icon.green { color:#238b62; background:#e9f6ef; }
+.dataset-stat-icon.coral { color:#d47768; background:#fff0ed; }
+.dataset-stat-value { color:#172b4d; font-size:27px; font-weight:750; line-height:1.2; }
+.dataset-stat-label { color:#34445c; font-size:13px; font-weight:650; margin-top:5px; }
+.dataset-stat-caption { color:#91a0b3; font-size:11px; margin-top:5px; }
+.dataset-records-panel { min-width:0; padding:22px; }
+.dataset-records-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.dataset-records-heading h2 { color:#172b4d; font-size:18px; margin:0 0 5px; }
+.dataset-record-count { white-space:nowrap; background:#f1f5f9; color:#60718a; border-radius:20px; padding:7px 11px; font-size:11px; font-weight:700; }
+.dataset-filter-bar { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 15px; }
+.dataset-filter-bar select,.dataset-search-wrap { height:42px; border:1px solid #e1e8f0; border-radius:9px; background:#fff; color:#465873; font-size:12px; }
+.dataset-filter-bar select { padding:0 30px 0 12px; min-width:135px; outline:none; }
+.dataset-search-wrap { display:flex; align-items:center; gap:8px; padding:0 11px; flex:1 1 210px; color:#8a99ad; }
+.dataset-search-wrap input { border:0; outline:0; width:100%; min-width:0; color:#34445c; font:inherit; background:transparent; }
+.dataset-search-wrap:focus-within,.dataset-filter-bar select:focus { border-color:#168c83; box-shadow:0 0 0 3px rgba(22,140,131,.08); }
+.dataset-clear-search { border:0; background:transparent; color:#8290a5; font-size:20px; cursor:pointer; }
+.dataset-table-meta { display:flex; justify-content:space-between; gap:12px; color:#8b99aa; font-size:11px; margin:0 0 10px; }
+.dataset-table-scroll { width:100%; overflow:auto; max-height:570px; border:1px solid #e8edf3; border-radius:10px; }
+.dataset-table { width:max-content; min-width:100%; border-collapse:separate; border-spacing:0; white-space:nowrap; font-size:12px; }
+.dataset-table th { position:sticky; top:0; z-index:1; padding:13px 15px; text-align:left; background:#f4f7fa; color:#566982; font-size:11px; font-weight:750; text-transform:capitalize; border-bottom:1px solid #e6ecf2; }
+.dataset-table td { padding:12px 15px; color:#485a73; border-bottom:1px solid #edf1f5; background:#fff; font-variant-numeric:tabular-nums; }
+.dataset-table tbody tr:hover td { background:#f7fbfa; }
+.dataset-table tbody tr:last-child td { border-bottom:0; }
+.dataset-action-heading { position:sticky; right:0; }
+.dataset-diagnosis { display:inline-flex; align-items:center; gap:6px; padding:5px 9px; border-radius:20px; font-size:11px; font-weight:700; }
+.dataset-diagnosis > span { width:6px; height:6px; border-radius:50%; background:currentColor; }
+.dataset-diagnosis.is-benign { color:#16845e; background:#e8f6ee; }
+.dataset-diagnosis.is-malignant { color:#c65f55; background:#fff0ed; }
+.dataset-view-button { border:1px solid #dce9e7; border-radius:7px; padding:6px 9px; background:#f3faf8; color:#168c83; font-size:11px; font-weight:650; cursor:pointer; }
+.dataset-view-button:hover { background:#e5f4f1; }
+.dataset-empty { text-align:center; padding:28px !important; color:#8795a8 !important; }
+.dataset-pagination { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:15px; color:#8290a5; font-size:12px; }
+.dataset-pagination div { display:flex; gap:8px; }
+.dataset-pagination button { border:1px solid #e0e7ef; background:#fff; color:#43546d; border-radius:7px; padding:8px 13px; font-size:12px; cursor:pointer; }
+.dataset-pagination button:disabled { opacity:.4; cursor:not-allowed; }
+.dataset-api-note { display:flex; align-items:flex-start; gap:8px; margin-top:16px; padding:11px 13px; border-radius:8px; background:#f6f8fb; color:#8290a5; font-size:11px; line-height:1.5; }
+.dataset-api-note svg { flex:0 0 auto; margin-top:1px; }
+.dataset-state,.dataset-error-box { padding:18px; border-radius:10px; background:#fff; color:#718198; border:1px solid #e8edf3; font-size:13px; }
+.dataset-error-box { color:#b84e49; background:#fff6f5; border-color:#f4d9d5; }
+.dataset-inline-loading { color:#168c83; font-size:11px; margin:0 0 8px; }
+.dataset-modal-backdrop { position:fixed; inset:0; z-index:1000; display:grid; place-items:center; padding:20px; background:rgba(15,28,48,.48); }
+.dataset-detail-modal { width:min(900px,100%); max-height:85vh; overflow:auto; background:#fff; border-radius:16px; padding:24px; box-shadow:0 20px 70px rgba(0,0,0,.2); }
+.dataset-modal-heading { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+.dataset-modal-heading span { color:#168c83; font-size:10px; font-weight:800; letter-spacing:1px; }
+.dataset-modal-heading h2 { color:#172b4d; font-size:21px; margin:6px 0 0; }
+.dataset-modal-heading button { width:34px; height:34px; border:0; border-radius:50%; background:#f1f4f7; color:#52647d; font-size:23px; cursor:pointer; }
+.dataset-modal-diagnosis { display:flex; align-items:center; gap:12px; margin:18px 0; color:#8290a5; font-size:12px; }
+.dataset-detail-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.dataset-detail-item { min-width:0; padding:11px 12px; background:#f7f9fb; border:1px solid #edf1f5; border-radius:8px; }
+.dataset-detail-item span { display:block; color:#8290a5; font-size:10px; text-transform:capitalize; margin-bottom:6px; }
+.dataset-detail-item strong { color:#34445c; font-size:12px; font-variant-numeric:tabular-nums; }
+@media(max-width:1000px) { .dataset-stats-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:650px) { .dataset-heading { align-items:flex-start; flex-direction:column; } .dataset-records-panel { padding:15px; } .dataset-filter-bar { flex-direction:column; } .dataset-filter-bar select { width:100%; } .dataset-table-meta { flex-direction:column; } .dataset-detail-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .dataset-pagination { align-items:flex-start; flex-direction:column; } }
