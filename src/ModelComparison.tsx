@@ -6,7 +6,7 @@ import {
 } from "recharts";
 import "./ModelComparison.css";
 
-const API_URL = "http://https://breast-cancer-classifier-backend.onrender.com";
+const API_URL = "https://breast-cancer-classifier-backend.onrender.com";
 
 type ModelMetric = {
   model: string;
