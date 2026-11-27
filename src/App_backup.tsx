@@ -35,7 +35,7 @@ import './App.css'
 import './DatasetExplorer.css'
 import './PCAVisualization.css'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'http://https://breast-cancer-classifier-backend.onrender.com'
 
 const datasetData = [
   { name: 'Benign', value: 357, color: '#168C83' },

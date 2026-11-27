@@ -39,7 +39,7 @@ import ModelComparison from './ModelComparison'
 import ConfusionMatrix from './ConfusionMatrix'
 import PredictionDemo from './PredictionDemo'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'http://https://breast-cancer-classifier-backend.onrender.com'
 
 const datasetData = [
   { name: 'Benign', value: 357, color: '#168C83' },

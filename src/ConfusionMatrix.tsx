@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./ConfusionMatrix.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "http://https://breast-cancer-classifier-backend.onrender.com";
 
 type MatrixResponse = {
   model: string;

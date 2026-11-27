@@ -4,7 +4,7 @@ import axios from 'axios';
 import { Activity, RotateCcw, Sparkles, AlertCircle, CheckCircle2 } from 'lucide-react';
 import './PredictionDemo.css';
 
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = 'http://https://breast-cancer-classifier-backend.onrender.com';
 
 const initialFeatures: Record<string, number> = {
   mean_radius: 14.0,
